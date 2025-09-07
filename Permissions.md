@@ -90,7 +90,7 @@
   - Are used to put Marvellous Suspender commands in the browser context menu.
 
 - ### cookies
-  - Are only used for migrating old versions of the extension.
+  - Are only used for migrating old versions of the extension, where the page scroll position was stored as a cookie.
 
 - ### `content_scripts`
   - http://\*/\*, https://\*/\*, file://\*/\*
